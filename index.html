@@ -19,7 +19,19 @@
     <a href="#">ABOUT こだわり</a>
     <a href="#">CONTACT お問い合わせ</a>
   </nav>
+  <button type="button" class="hamburger" aria-label="メニューを開く" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
 </header>
+
+<div class="nav-drawer" aria-hidden="true">
+  <button type="button" class="nav-drawer-close" aria-label="メニューを閉じる">✕</button>
+  <a href="#">MENU メニュー</a>
+  <a href="#">STORE 店舗</a>
+  <a href="#">ABOUT こだわり</a>
+  <a href="#">CONTACT お問い合わせ</a>
+</div>
+<div class="nav-overlay"></div>
 
 <!-- ─── HERO ─── -->
 <section class="hero">
@@ -31,7 +43,7 @@
     <p class="hero-body">コナ山麓の火山性土壌で育まれた豆を、丁寧に手摘みし、時間をかけて焙煎しています。</p>
     <a href="#" class="btn-primary">メニューを見る →</a>
   </div>
-  <div class="hero-image animate fade-right" style="background: repeating-linear-gradient(45deg, oklch(60% 0.07 55) 0 16px, oklch(93% 0.02 80) 16px 32px);">
+  <div class="hero-image hero-image--bg animate fade-right">
     <span class="img-placeholder">hero photo — kona coffee</span>
   </div>
 </section>
@@ -45,7 +57,7 @@
   <div class="menu-grid">
 
     <div class="menu-card animate">
-      <div class="menu-photo" style="background: repeating-linear-gradient(45deg, oklch(60% 0.08 55) 0 12px, oklch(93% 0.02 80) 12px 24px);">
+      <div class="menu-photo menu-photo--kona">
         <span class="menu-photo-placeholder">Kona Blend Latte</span>
       </div>
       <div class="menu-name">コナ ブレンド ラテ</div>
@@ -56,7 +68,7 @@
     </div>
 
     <div class="menu-card animate">
-      <div class="menu-photo" style="background: repeating-linear-gradient(45deg, oklch(64% 0.05 90) 0 12px, oklch(93% 0.02 80) 12px 24px);">
+      <div class="menu-photo menu-photo--macadamia">
         <span class="menu-photo-placeholder">Macadamia Cappuccino</span>
       </div>
       <div class="menu-name">マカダミアナッツ カプチーノ</div>
@@ -67,7 +79,7 @@
     </div>
 
     <div class="menu-card animate">
-      <div class="menu-photo" style="background: repeating-linear-gradient(45deg, oklch(72% 0.10 100) 0 12px, oklch(93% 0.02 80) 12px 24px);">
+      <div class="menu-photo menu-photo--pineapple">
         <span class="menu-photo-placeholder">Pineapple Cold Brew</span>
       </div>
       <div class="menu-name">パイナップル コールドブリュー</div>
@@ -78,7 +90,7 @@
     </div>
 
     <div class="menu-card animate">
-      <div class="menu-photo" style="background: repeating-linear-gradient(45deg, oklch(56% 0.11 20) 0 12px, oklch(93% 0.02 80) 12px 24px);">
+      <div class="menu-photo menu-photo--guava">
         <span class="menu-photo-placeholder">Guava Iced Tea</span>
       </div>
       <div class="menu-name">グァバ アイスティー</div>
@@ -102,21 +114,21 @@
   <div class="story-images">
 
     <div class="story-img-wrap animate">
-      <div class="story-img" style="background: repeating-linear-gradient(45deg, oklch(55% 0.06 55) 0 14px, oklch(88% 0.03 80) 14px 28px);">
+      <div class="story-img story-img--farm">
         <span class="story-img-placeholder">Coffee Farm</span>
       </div>
       <div class="story-img-label">コーヒー農園</div>
     </div>
 
     <div class="story-img-wrap animate">
-      <div class="story-img" style="background: repeating-linear-gradient(45deg, oklch(55% 0.06 55) 0 14px, oklch(88% 0.03 80) 14px 28px);">
+      <div class="story-img story-img--farm">
         <span class="story-img-placeholder">Hand-picked Harvest</span>
       </div>
       <div class="story-img-label">手摘み収穫</div>
     </div>
 
     <div class="story-img-wrap animate">
-      <div class="story-img" style="background: repeating-linear-gradient(45deg, oklch(55% 0.06 55) 0 14px, oklch(88% 0.03 80) 14px 28px);">
+      <div class="story-img story-img--farm">
         <span class="story-img-placeholder">Roasting</span>
       </div>
       <div class="story-img-label">自家焙煎</div>
